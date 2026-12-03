@@ -64,10 +64,10 @@ void main() {
     expect(total(month, 'ingreso'), 150000);
     expect(total(month, 'gasto'), 12500);
     expect(total(month, 'ingreso') - total(month, 'gasto'), 137500);
-    expect(
-      expensesByCategory(month),
-      {'Alimentación': 8500, 'Transporte': 4000},
-    );
+    expect(expensesByCategory(month), {
+      'Alimentación': 8500,
+      'Transporte': 4000,
+    });
     expect(expensesByCategory([]), isEmpty);
     expect(monthKey(DateTime(2026, 1, 1)), '2026-01');
   });
