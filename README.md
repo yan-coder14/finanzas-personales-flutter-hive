@@ -49,3 +49,7 @@ Aplicación móvil multiplataforma desarrollada en Flutter y Dart para el regist
 - [Entorno de desarrollo](docs/entorno.md)
 - [Pruebas manuales (M01–M14)](docs/pruebas-manuales.md)
 - [Reflexión técnica](docs/reflexion.md)
+
+## Video de demostración
+
+[Ver video demostrativo en YouTube](https://youtu.be/RBccDQ1GDF4)
